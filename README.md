@@ -21,10 +21,10 @@ Four stages, four jobs:
 4. **The reranker** is a cross-encoder. The bi-encoder dense retriever embeds query and document separately; a cross-encoder feeds both into one model and returns a relevance score with full joint attention. Slower per call, much higher accuracy. So we run it only on the top-50 candidates.
 
 ![How a BEIR dataset is structured](./assets/beir-dataset.png)
-![How BM25 ranks documents](../assets/bm25.png)
-![How dense retrieval ranks documents](../assets/embeddings.png)
-![How Reciprocal Rank Fusion combines two rankings](../assets/rrf.png)
-![How a cross-encoder rerank works](../assets/reranking.png)
+![How BM25 ranks documents](./assets/bm25.png)
+![How dense retrieval ranks documents](./assets/embeddings.png)
+![How Reciprocal Rank Fusion combines two rankings](./assets/rrf.png)
+![How a cross-encoder rerank works](./assets/reranking.png)
 
 ## The two-stage retrieval pipeline
 
