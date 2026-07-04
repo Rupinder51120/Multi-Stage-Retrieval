@@ -38,4 +38,4 @@ graph LR
     FUSED --> RR[Cross-encoder<br/>rerank]
     RR --> TOP[Top 10]
 ```
-![How NDCG@10 measures retrieval quality](../assets/ndcg.png)
+![How NDCG@10 measures retrieval quality](./assets/ndcg.png)
